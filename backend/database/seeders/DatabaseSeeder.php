@@ -27,8 +27,8 @@ class DatabaseSeeder extends Seeder
          User::factory(10)->create(['role' => 'student']);
          User::factory(10)->create(['role' => 'instructor']);
         // call the CourseSeeder to seed courses
-        $this->call(CategorySeeder::class);
-        $this->call(CourseSeeder::class);
+        // $this->call(CategorySeeder::class);
+        // $this->call(CourseSeeder::class);
 
 
     }
